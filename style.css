@@ -1,0 +1,304 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: black;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    position: fixed;
+    width: 100%;
+    background: red;
+    z-index: 1000;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HOME */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 120px 10%;
+    min-height: 100vh;
+}
+
+.home img {
+    width: 400px;
+    border-radius: 70%;
+}
+
+
+/* BUTTON */
+.btn {
+    padding: 20px 40px;
+    background: red;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+
+
+.btn.outline {
+    /* background: transparent; */
+    border: 2px solid #020617;
+    color: white;
+}
+
+/* About section */
+
+.about {
+  padding: 80px 10%;
+  background: black;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Profile Image */
+/* .about-img img {
+  width: 550px;
+  border-radius: 90%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: 0.4s ease;
+} */
+
+/* Image hover effect */
+/* .about-img img:hover {
+  transform: scale(1.05);
+} */
+
+/* Content */
+.about-content {
+  max-width: 1200px;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Skills */
+.skills {
+  margin-top: 20px;
+}
+
+.skills span {
+  display: inline-block;
+  margin: 8px 8px 0 0;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: black;
+  font-size: 14px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Skill hover */
+.skills span:hover {
+  background: red;
+  color: white;
+}
+
+/* SECTIONS */
+section {
+    padding: 100px 20%;
+}
+
+
+/* ===== SERVICES SECTION ===== */
+.services-section {
+  padding: 80px 10%;
+  background: black;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.section-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+/* Grid Layout */
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Service Card */
+.service-card {
+  background: #ffffff;
+  padding: 35px 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover Effect */
+.service-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Icon */
+.service-icon {
+  font-size: 45px;
+  color: red;
+  margin-bottom: 20px;
+  transition: transform 0.4s ease;
+}
+
+/* Icon Animation */
+.service-card:hover .service-icon {
+  transform: rotate(360deg);
+}
+
+/* Title */
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+/* Text */
+.service-card p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .services-section {
+    padding: 60px 5%;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+}
+
+
+/* Smooth scroll when clicking navbar */
+/* html {
+  scroll-behavior: smooth;
+} */
+
+/* Projects section */
+.projects {
+  padding: 80px 10%;
+  background: black;
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+/* Grid layout */
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Card design */
+.project-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: 0.4s ease;
+  cursor: pointer;
+}
+
+.project-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+
+/* Hover animation */
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Images */
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Text */
+.project-card h3 {
+  margin: 15px;
+}
+
+.project-card p {
+  margin: 0 15px 20px;
+  color: #555;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    padding: 30px;
+    text-align: center;
+}
+
+.social-icons a {
+    color: red;
+    font-size: 22px;
+    margin: 0 10px;
+}
